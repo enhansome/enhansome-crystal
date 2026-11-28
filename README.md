@@ -6,7 +6,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of awesome Crystal code and resources. Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 543,944 | 🐛 103 | 📅 2026-09-02 and [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,812 | 🐛 67 | 🌐 Ruby | 📅 2024-06-02.
+A curated list of awesome Crystal code and resources. Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,382 | 🐛 103 | 📅 2026-09-02 and [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,810 | 🐛 67 | 🌐 Ruby | 📅 2024-06-02.
 The goal is to have projects mostly stable and useful for the community.
 
 Search shards at [shards.info](https://shards.info) for more.
@@ -87,17 +87,17 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 * [fzy](https://github.com/hugopl/fzy) ⭐ 48 | 🐛 0 | 🌐 Crystal | 📅 2024-11-14 - A Crystal port of awesome Fzy project fuzzy finder algorithm
 * [crystalg](https://github.com/tobyapi/crystalg) ⭐ 39 | 🐛 0 | 🌐 Crystal | 📅 2021-04-06 - A Generic Algorithm Library
 * [Goban](https://github.com/soya-daizu/goban) ⭐ 34 | 🐛 0 | 🌐 Crystal | 📅 2026-11-26 - A fast and efficient QR Code implementation
-* [blurhash.cr](https://github.com/Sija/blurhash.cr) ⭐ 28 | 🐛 0 | 🌐 Crystal | 📅 2024-03-04 - [BlurHash](https://github.com/woltapp/blurhash) ⭐ 17,088 | 🐛 51 | 🌐 C | 📅 2024-07-08 implementation
+* [blurhash.cr](https://github.com/Sija/blurhash.cr) ⭐ 28 | 🐛 0 | 🌐 Crystal | 📅 2024-03-04 - [BlurHash](https://github.com/woltapp/blurhash) ⭐ 17,087 | 🐛 51 | 🌐 C | 📅 2024-07-08 implementation
 * [crystaledge](https://github.com/unn4m3d/crystaledge) ⭐ 27 | 🐛 0 | 🌐 Crystal | 📅 2023-07-08 - A pure Vector Math library
 * [qr-code](https://github.com/spider-gazelle/qr-code) ⭐ 24 | 🐛 0 | 🌐 Crystal | 📅 2026-07-09 - QR Code generator
 * [graphlb](https://github.com/mettuaditya/graphlb) ⭐ 21 | 🐛 0 | 🌐 Crystal | 📅 2021-06-15 - Collection of graph datastructure and algorithms
 * [markov](https://github.com/mccallofthewild/markov) ⭐ 20 | 🐛 0 | 🌐 Crystal | 📅 2021-03-22 - Build Markov Chains and run Markov Processes
-* [csuuid](https://github.com/wyhaines/csuuid.cr) ⭐ 19 | 🐛 0 | 🌐 Crystal | 📅 2024-10-08 - A Chronologically Sortable UUID
+* [csuuid](https://github.com/wyhaines/csuuid.cr) ⭐ 19 | 🐛 0 | 🌐 Crystal | 📅 2026-11-28 - A Chronologically Sortable UUID
 * [haversine](https://github.com/geocrystal/haversine) ⭐ 19 | 🐛 0 | 🌐 Crystal | 📅 2026-07-26 - An Implementation of the Haversine formula
 * [kd\_tree](https://github.com/geocrystal/kd_tree) ⭐ 19 | 🐛 0 | 🌐 Crystal | 📅 2026-06-28 - An implementation of "K-Dimensional Tree" and "N-Nearest Neighbors"
 * [edits.cr](https://github.com/tcrouch/edits.cr) ⭐ 17 | 🐛 0 | 🌐 Crystal | 📅 2026-03-01 - Collection of edit distance algorithms
 * [ksuid.cr](https://github.com/Sija/ksuid.cr) ⭐ 17 | 🐛 0 | 🌐 Crystal | 📅 2023-10-12 - K-Sortable Globally Unique IDs
-* [splay\_tree\_map](https://github.com/wyhaines/splay_tree_map.cr) ⭐ 17 | 🐛 0 | 🌐 Crystal | 📅 2026-05-15 - Splay Tree implementation that conforms to the Hash ducktype
+* [splay\_tree\_map](https://github.com/wyhaines/splay_tree_map.cr) ⭐ 17 | 🐛 0 | 🌐 Crystal | 📅 2026-11-28 - Splay Tree implementation that conforms to the Hash ducktype
 * [crie](https://github.com/c910335/crie) ⭐ 13 | 🐛 0 | 🌐 Crystal | 📅 2021-05-19 - Compile-time Trie
 * [bisect](https://github.com/spider-gazelle/bisect) ⭐ 12 | 🐛 0 | 🌐 Crystal | 📅 2025-10-29 - Inserting values into a sorted array
 * [crystal-linked-list](https://github.com/abvdasker/crystal-linked-list) ⭐ 12 | 🐛 0 | 🌐 Crystal | 📅 2020-03-24 - Implementation of Linked List
@@ -117,7 +117,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 ## C bindings
 
-* [duktape.cr](https://github.com/jessedoyle/duktape.cr) ⭐ 140 | 🐛 6 | 🌐 Crystal | 📅 2023-07-10 - Bindings for the [Duktape](https://github.com/svaarala/duktape) ⭐ 6,216 | 🐛 481 | 🌐 JavaScript | 📅 2026-09-04 javascript engine
+* [duktape.cr](https://github.com/jessedoyle/duktape.cr) ⭐ 140 | 🐛 6 | 🌐 Crystal | 📅 2023-07-10 - Bindings for the [Duktape](https://github.com/svaarala/duktape) ⭐ 6,215 | 🐛 481 | 🌐 JavaScript | 📅 2026-09-04 javascript engine
 * [wasmer-crystal](https://github.com/naqvis/wasmer-crystal) ⭐ 103 | 🐛 0 | 🌐 Crystal | 📅 2026-05-18 - Bindings for the `wasmer` WebAssembly runtime
 * [clang.cr](https://github.com/crystal-lang/clang.cr) ⭐ 51 | 🐛 2 | 🌐 Crystal | 📅 2026-07-02 - Libclang bindings
 * [ssh2.cr](https://github.com/spider-gazelle/ssh2.cr) ⭐ 51 | 🐛 1 | 🌐 Crystal | 📅 2026-07-20 - Bindings for libssh2 library
@@ -135,7 +135,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 * [crystal-hunspell](https://github.com/mamantoha/crystal-hunspell) ⭐ 8 | 🐛 0 | 🌐 Crystal | 📅 2026-07-01 - Bindings for [Hunspell](https://hunspell.github.io/)
 * [crystal-gsl](https://github.com/konovod/crystal-gsl) ⭐ 5 | 🐛 0 | 🌐 Crystal | 📅 2026-02-18 - Bindings for [GNU Scientific Library](https://www.gnu.org/software/gsl/)
 * [v4l2.cr](https://github.com/spider-gazelle/v4l2.cr) ⭐ 5 | 🐛 0 | 🌐 Crystal | 📅 2024-06-06 - Bindings for [Video4Linux2](https://en.wikipedia.org/wiki/Video4Linux)
-* [exif.cr](https://github.com/Sija/exif.cr) ⭐ 4 | 🐛 0 | 🌐 Crystal | 📅 2026-11-22 - Bindings for the [libexif](https://github.com/libexif/libexif) ⭐ 381 | 🐛 35 | 🌐 C | 📅 2026-11-26 library
+* [exif.cr](https://github.com/Sija/exif.cr) ⭐ 4 | 🐛 0 | 🌐 Crystal | 📅 2026-11-22 - Bindings for the [libexif](https://github.com/libexif/libexif) ⭐ 381 | 🐛 37 | 🌐 C | 📅 2026-11-26 library
 * [wgpu-cr](https://github.com/raj/wgpu-cr) ⭐ 4 | 🐛 0 | 🌐 Crystal | 📅 2026-11-26 - Bindings for [wgpu-native](https://github.com/gfx-rs/wgpu-native) ⭐ 1,444 | 🐛 76 | 🌐 Rust | 📅 2026-10-26 (WebGPU)
 * [gpio.cr](https://github.com/spider-gazelle/gpio.cr) ⭐ 3 | 🐛 0 | 🌐 Crystal | 📅 2025-01-08 - Bindings for the gpiod library (general purpose IO control and feedback)
 * [nlopt.cr](https://github.com/konovod/nlopt.cr) ⭐ 3 | 🐛 0 | 🌐 Crystal | 📅 2025-01-30 - Bindings for [NLOpt](https://nlopt.readthedocs.io/en/latest/)
@@ -161,7 +161,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 ## CLI Utils
 
 * [hetzner-k3s](https://github.com/vitobotta/hetzner-k3s) ⭐ 3,735 | 🐛 1 | 🌐 Crystal | 📅 2026-11-27 - A CLI tool to quickly create and manage Kubernetes clusters in Hetzner Cloud
-* [oq](https://github.com/Blacksmoke16/oq) ⭐ 207 | 🐛 12 | 🌐 Crystal | 📅 2026-11-01 - A performant, and portable jq wrapper to facilitate the consumption and output of formats other than JSON; using [jq](https://github.com/stedolan/jq) ⭐ 36,376 | 🐛 468 | 🌐 C | 📅 2026-11-02 filters to transform the data
+* [oq](https://github.com/Blacksmoke16/oq) ⭐ 207 | 🐛 12 | 🌐 Crystal | 📅 2026-11-01 - A performant, and portable jq wrapper to facilitate the consumption and output of formats other than JSON; using [jq](https://github.com/stedolan/jq) ⭐ 36,386 | 🐛 473 | 🌐 C | 📅 2026-11-02 filters to transform the data
 * [tallboy](https://github.com/epoch/tallboy) ⭐ 62 | 🐛 2 | 🌐 Crystal | 📅 2021-04-27 - Generate ASCII character tables with support for spanning cells over multiple columns
 * [cride](https://github.com/j8r/cride) ⭐ 53 | 🐛 1 | 🌐 Crystal | 📅 2021-05-08 - A light CLI text editor/IDE
 * [meet](https://github.com/ryanprior/meet) ⭐ 41 | 🐛 0 | 🌐 Crystal | 📅 2023-03-25 - Start a jitsi meeting quickly from the comfort of your command line
@@ -181,7 +181,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 ## Compression
 
 * [Crystar](https://github.com/naqvis/crystar) ⭐ 47 | 🐛 1 | 🌐 Crystal | 📅 2024-06-20 - Readers and writers of Tar archive format
-* [zstd.cr](https://github.com/didactic-drunk/zstd.cr) ⭐ 45 | 🐛 2 | 🌐 Crystal | 📅 2024-05-14 - Bindings for [Zstandard](https://github.com/facebook/zstd) ⭐ 28,360 | 🐛 394 | 🌐 C | 📅 2026-11-27 compression library
+* [zstd.cr](https://github.com/didactic-drunk/zstd.cr) ⭐ 45 | 🐛 2 | 🌐 Crystal | 📅 2024-05-14 - Bindings for [Zstandard](https://github.com/facebook/zstd) ⭐ 28,372 | 🐛 394 | 🌐 C | 📅 2026-11-27 compression library
 * [snappy](https://github.com/naqvis/snappy) ⭐ 22 | 🐛 0 | 🌐 Crystal | 📅 2026-08-20 -  Snappy compression format reader/writer for Crystal
 * [polylines.cr](https://github.com/BuonOmo/polylines.cr) ⭐ 10 | 🐛 0 | 🌐 Crystal | 📅 2021-06-17 — compression of series of coordinates
 * [Gzip](https://crystal-lang.org/api/Compress/Gzip.html) - readers and writers of gzip format (Crystal stdlib)
@@ -320,14 +320,14 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 * [crystal-chipmunk](https://github.com/oprypin/crystal-chipmunk) ⭐ 45 | 🐛 0 | 🌐 Crystal | 📅 2025-10-26 - Bindings to [Chipmunk](http://chipmunk-physics.net/), a fast and lightweight 2D game physics library
 * [entitas.cr](https://github.com/spoved/entitas.cr) ⭐ 38 | 🐛 0 | 🌐 Crystal | 📅 2026-10-30 - A Entity Component System Framework for Crystal
 * [MyECS](https://github.com/konovod/myecs) ⭐ 21 | 🐛 0 | 🌐 Crystal | 📅 2024-02-16 - A Sparse Entity Component System Framework for Crystal
-* [crystal-imgui-sfml](https://github.com/oprypin/crystal-imgui-sfml) ⭐ 18 | 🐛 1 | 🌐 Crystal | 📅 2025-11-23 - Bindings to integrate [Dear ImGui](https://github.com/ocornut/imgui) ⭐ 77,275 | 🐛 1,208 | 🌐 C++ | 📅 2026-11-27 into an [SFML](https://www.sfml-dev.org/) project
+* [crystal-imgui-sfml](https://github.com/oprypin/crystal-imgui-sfml) ⭐ 18 | 🐛 1 | 🌐 Crystal | 📅 2025-11-23 - Bindings to integrate [Dear ImGui](https://github.com/ocornut/imgui) ⭐ 77,280 | 🐛 1,210 | 🌐 C++ | 📅 2026-11-27 into an [SFML](https://www.sfml-dev.org/) project
 * [SDL-Crystal-Bindings](https://github.com/Hadeweka/SDL-Crystal-Bindings) ⭐ 16 | 🐛 0 | 🌐 Crystal | 📅 2026-08-13 - Direct (unsafe) bindings to [SDL2](https://www.libsdl.org/), intended for writing own game libraries
 
 ## GUI Development
 
 * [GTK4.cr](https://github.com/hugopl/gtk4.cr) ⭐ 129 | 🐛 10 | 🌐 Crystal | 📅 2025-09-05 - Bindings for [GTK4](https://docs.gtk.org/gtk4/overview.html) with Crystalized API
 * [Iu](https://github.com/grkek/iu) ⭐ 77 | 🐛 1 | 🌐 Crystal | 📅 2024-02-19 - UI framework based on the [Fusion/libui.cr](https://github.com/Fusion/libui.cr) ⭐ 182 | 🐛 5 | 🌐 Crystal | 📅 2020-04-19 library, with custom elements and modified bindings from [hedron-crystal/hedron](https://github.com/hedron-crystal/hedron) ⚠️ Archived
-* [crystal-imgui](https://github.com/oprypin/crystal-imgui) ⭐ 75 | 🐛 0 | 🌐 Crystal | 📅 2025-11-23 - Bindings to [Dear ImGui](https://github.com/ocornut/imgui) ⭐ 77,275 | 🐛 1,208 | 🌐 C++ | 📅 2026-11-27, an immediate-mode graphical UI library
+* [crystal-imgui](https://github.com/oprypin/crystal-imgui) ⭐ 75 | 🐛 0 | 🌐 Crystal | 📅 2025-11-23 - Bindings to [Dear ImGui](https://github.com/ocornut/imgui) ⭐ 77,280 | 🐛 1,210 | 🌐 C++ | 📅 2026-11-27, an immediate-mode graphical UI library
 * [CrymbleUI](https://github.com/wolfgang371/crymbleui) ⭐ 52 | 🐛 1 | 🌐 Crystal | 📅 2026-10-19 - A nice and fast GUI framework for Crystal. Declarative DSL, Reactive State, Performant, Rich Widget Set including VirtualMatrix and RecursiveGrid
 * [Ultimate GTK4 Crystal Guide](https://ultimate-gtk4-crystal-guide.geopjr.dev/) - Learn how to create premium GTK4 apps in Crystal
 
@@ -392,14 +392,14 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 ## Logging and monitoring
 
-* [statsd.cr](https://github.com/miketheman/statsd.cr) ⭐ 36 | 🐛 1 | 🌐 Crystal | 📅 2023-06-16 - [Statsd](https://github.com/etsy/statsd) ⭐ 18,075 | 🐛 94 | 🌐 JavaScript | 📅 2025-05-20 client library
+* [statsd.cr](https://github.com/miketheman/statsd.cr) ⭐ 36 | 🐛 1 | 🌐 Crystal | 📅 2023-06-16 - [Statsd](https://github.com/etsy/statsd) ⭐ 18,074 | 🐛 94 | 🌐 JavaScript | 📅 2025-05-20 client library
 * [crafana](https://github.com/spoved/crafana.cr) ⭐ 20 | 🐛 1 | 🌐 Crystal | 📅 2024-01-26 - A [Grafana](https://grafana.com/) library to help autogenerate dashboards
 * [fiber\_metrics.cr](https://github.com/didactic-drunk/fiber_metrics.cr) ⭐ 9 | 🐛 0 | 🌐 Crystal | 📅 2022-06-06 - Track run time, wait time, or memory allocations per `Fiber`, method or block
 * [Log](https://crystal-lang.org/api/Log.html) - logging utility (Crystal stdlib)
 
 ## Machine Learning
 
-* [Cadmium](https://github.com/cadmiumcr/cadmium) ⭐ 211 | 🐛 9 | 🌐 Just | 📅 2026-01-05 - NLP library based heavily on [natural](https://github.com/NaturalNode/natural) ⭐ 10,884 | 🐛 88 | 🌐 JavaScript | 📅 2026-10-26
+* [Cadmium](https://github.com/cadmiumcr/cadmium) ⭐ 211 | 🐛 9 | 🌐 Just | 📅 2026-01-05 - NLP library based heavily on [natural](https://github.com/NaturalNode/natural) ⭐ 10,883 | 🐛 89 | 🌐 JavaScript | 📅 2026-10-26
 * [shainet](https://github.com/NeuraLegion/shainet) ⭐ 198 | 🐛 1 | 🌐 Crystal | 📅 2026-11-26 - SHAInet (Neural Network in pure crystal)
 * [crystal-fann](https://github.com/NeuraLegion/crystal-fann) ⭐ 88 | 🐛 4 | 🌐 Crystal | 📅 2026-01-15 - FANN (Fast Artifical Neural Network) binding
 * [ai4cr](https://github.com/drhuffman12/ai4cr) ⭐ 27 | 🐛 2 | 🌐 Crystal | 📅 2021-10-04 - Artificial Intelligence (based on <https://github.com/SergioFierens/ai4r> ⭐ 722 | 🐛 0 | 🌐 Ruby | 📅 2025-07-18)
@@ -440,7 +440,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 * [port\_midi](https://github.com/jimm/crystal_port_midi) ⭐ 7 | 🐛 0 | 🌐 Crystal | 📅 2024-05-08 - Crystal C bindings for the PortMIDI cross-platform MIDI I/O library
 * [iterm2](https://github.com/toddsundsted/iterm2) ⭐ 6 | 🐛 0 | 🌐 Crystal | 📅 2021-07-09 - Display images within the terminal using the ITerm2 Inline Images Protocol
 * [sentry](https://github.com/crystal-china/sentry) ⭐ 6 | 🐛 0 | 🌐 Crystal | 📅 2026-11-03 - Build/Runs your crystal application, watches files, and rebuilds/restarts app on file changes.
-* [serf-handler.cr](https://github.com/wyhaines/serf-handler.cr) ⭐ 1 | 🐛 0 | 🌐 Crystal | 📅 2021-03-23 - Framework for building Serf handlers, with a suite of useful builtin capabilities
+* [serf-handler.cr](https://github.com/wyhaines/serf-handler.cr) ⭐ 1 | 🐛 0 | 🌐 Crystal | 📅 2026-11-28 - Framework for building Serf handlers, with a suite of useful builtin capabilities
 * [cpf\_cnpj](https://codeberg.org/gunbolt/cpf_cnpj) - Provide utilities for validating and formatting CPF and CNPJ identifiers
 
 ## Network Protocols
@@ -455,8 +455,8 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 * [crystal-mqtt](https://github.com/spider-gazelle/crystal-mqtt) ⭐ 21 | 🐛 0 | 🌐 Crystal | 📅 2026-10-27 - A MQTT client
 * [crystal-snmp](https://github.com/spider-gazelle/crystal-snmp) ⭐ 19 | 🐛 0 | 🌐 Crystal | 📅 2026-11-26 - An SNMP implementation with version 1, 2c and 3 support
 * [dns](https://github.com/spider-gazelle/dns) ⭐ 18 | 🐛 0 | 🌐 Crystal | 📅 2026-11-27 - DNS protocol implementation and resolver
-* [crystal-json-socket](https://github.com/foi/crystal-json-socket) ⭐ 14 | 🐛 0 | 🌐 Crystal | 📅 2023-02-05 - JSON-socket client & server implementation. Inspired by and compatible with [node-json-socket](https://github.com/sebastianseilund/node-json-socket/) ⭐ 153 | 🐛 21 | 🌐 JavaScript | 📅 2022-11-28 and [ruby-json-socket](https://github.com/foi/ruby-json-socket) ⚠️ Archived
-* [Matter](https://github.com/Crystal-Matter/matter) ⭐ 11 | 🐛 0 | 🌐 Crystal | 📅 2026-11-27 - Matter protocol for smart home and Internet of things (IoT) devices
+* [crystal-json-socket](https://github.com/foi/crystal-json-socket) ⭐ 14 | 🐛 0 | 🌐 Crystal | 📅 2023-02-05 - JSON-socket client & server implementation. Inspired by and compatible with [node-json-socket](https://github.com/sebastianseilund/node-json-socket/) ⭐ 154 | 🐛 21 | 🌐 JavaScript | 📅 2022-11-28 and [ruby-json-socket](https://github.com/foi/ruby-json-socket) ⚠️ Archived
+* [Matter](https://github.com/Crystal-Matter/matter) ⭐ 11 | 🐛 2 | 🌐 Crystal | 📅 2026-11-28 - Matter protocol for smart home and Internet of things (IoT) devices
 * [telnet.cr](https://github.com/spider-gazelle/telnet.cr) ⭐ 11 | 🐛 0 | 🌐 Crystal | 📅 2021-05-26 - Telnet protocol
 * [crystal-swim](https://github.com/alumna/crystal-swim) ⭐ 9 | 🐛 0 | 🌐 Crystal | 📅 2026-10-08 - Decentralized cluster discovery and eventually consistent failure detection using SWIM
 * [mDNS](https://github.com/spider-gazelle/mdns) ⭐ 8 | 🐛 0 | 🌐 Crystal | 📅 2024-02-04 - DNS Service Discovery and multicast DNS
@@ -538,7 +538,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 ## Security
 
-* [OWASP Noir](https://github.com/owasp-noir/noir) ⭐ 1,513 | 🐛 11 | 🌐 Crystal | 📅 2026-11-27 - Attack surface detector that identifies endpoints by static analysis
+* [OWASP Noir](https://github.com/owasp-noir/noir) ⭐ 1,516 | 🐛 59 | 🌐 Crystal | 📅 2026-11-28 - Attack surface detector that identifies endpoints by static analysis
 * [XSSMaze](https://github.com/hahwul/xssmaze) ⭐ 41 | 🐛 0 | 🌐 Crystal | 📅 2026-11-18 - XSSMaze is a web service that tests security tools using diverse XSS cases
 * [cyclonedx-cr](https://github.com/hahwul/cyclonedx-cr) ⭐ 7 | 🐛 4 | 🌐 Crystal | 📅 2026-11-21 - CycloneDX SBOM(Software Bill of Materials) generator for Crystal projects
 
@@ -588,7 +588,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 ## Third-party APIs
 
-* [raven.cr](https://github.com/sija/raven.cr) ⭐ 136 | 🐛 5 | 🌐 Crystal | 📅 2026-10-31 - Raven is a client for [Sentry](https://github.com/getsentry/sentry) ⭐ 45,893 | 🐛 2,303 | 🌐 Python | 📅 2026-11-27
+* [raven.cr](https://github.com/sija/raven.cr) ⭐ 136 | 🐛 5 | 🌐 Crystal | 📅 2026-10-31 - Raven is a client for [Sentry](https://github.com/getsentry/sentry) ⭐ 45,894 | 🐛 2,301 | 🌐 Python | 📅 2026-11-28
 * [awscr-s3](https://github.com/taylorfinnell/awscr-s3) ⭐ 92 | 🐛 7 | 🌐 Crystal | 📅 2026-11-27 - AWS S3 interface
 * [twitter-crystal](https://github.com/sferik/twitter-crystal) ⭐ 82 | 🐛 3 | 🌐 Crystal | 📅 2020-09-03 - A library to access the Twitter API
 * [stripe.cr](https://github.com/confact/stripe.cr) ⭐ 51 | 🐛 6 | 🌐 Crystal | 📅 2025-12-12 - Stripe api wrapper
@@ -609,7 +609,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 * [tmdb.cr](https://github.com/mmacia/tmdb.cr) ⭐ 4 | 🐛 0 | 🌐 Crystal | 📅 2025-12-10 - The Movie DB (TMDb) api wrapper
 * [ynab.cr](https://github.com/jaredsmithse/ynab.cr) ⭐ 4 | 🐛 5 | 🌐 Crystal | 📅 2021-01-26 - A library to interact with your YNAB data
 * [host\_meta](https://github.com/toddsundsted/host_meta) ⚠️ Archived - A Web Host Metadata (<https://tools.ietf.org/html/rfc6415>) client
-* [amazonite](https://github.com/rjnienaber/amazonite) ⭐ 1 | 🐛 1 | 🌐 Crystal | 📅 2026-11-21 - An unofficial SDK supporting popular AWS APIs
+* [amazonite](https://github.com/rjnienaber/amazonite) ⭐ 1 | 🐛 1 | 🌐 Crystal | 📅 2026-11-28 - An unofficial SDK supporting popular AWS APIs
 * [mixpanel-crystal](https://github.com/petoem/mixpanel-crystal) ⚠️ Archived - A library for sending events to Mixpanel
 
 ## TUI
@@ -627,7 +627,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 * [kemal](https://github.com/kemalcr/kemal) ⭐ 3,933 | 🐛 4 | 🌐 Crystal | 📅 2026-11-18 - Lightning Fast, Super Simple web framework. Inspired by Sinatra
 * [lucky](https://github.com/luckyframework/lucky) ⭐ 2,735 | 🐛 91 | 🌐 Crystal | 📅 2026-11-24 - Catch bugs early, forget about most performance issues, and spend more time on code instead of debugging and writing tests
-* [amber](https://github.com/amberframework/amber) ⭐ 2,606 | 🐛 44 | 🌐 Crystal | 📅 2026-11-26 - Open source efficient and cohesive web application framework
+* [amber](https://github.com/amberframework/amber) ⭐ 2,606 | 🐛 45 | 🌐 Crystal | 📅 2026-11-28 - Open source efficient and cohesive web application framework
 * [marten](https://github.com/martenframework/marten) ⭐ 490 | 🐛 20 | 🌐 Crystal | 📅 2026-11-25 - A web framework that makes building web applications easy, productive, and fun
 * [grip](https://github.com/grip-framework/grip) ⭐ 294 | 🐛 0 | 🌐 Crystal | 📅 2026-11-26 - The microframework for writing powerful web applications
 * [Athena](https://github.com/athena-framework/athena) ⭐ 240 | 🐛 12 | 🌐 Crystal | 📅 2026-11-07 - A web framework comprised of reusable, independent components
@@ -652,7 +652,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 # Resources
 
-* [Crystal Shards for Ruby Gems](https://github.com/crystal-lang/crystal/wiki/Crystal-Shards-for-Ruby-Gems) ⭐ 20,521 | 🐛 2,158 | 🌐 Crystal | 📅 2026-11-26 - A list of Ruby Gems and their Crystal Shards equivalents
+* [Crystal Shards for Ruby Gems](https://github.com/crystal-lang/crystal/wiki/Crystal-Shards-for-Ruby-Gems) ⭐ 20,521 | 🐛 2,155 | 🌐 Crystal | 📅 2026-11-28 - A list of Ruby Gems and their Crystal Shards equivalents
 * [crystal-koans](https://github.com/ilmanzo/crystal-koans) ⭐ 56 | 🐛 3 | 🌐 Crystal | 📅 2024-11-09 - Learn Crystal by writing unit tests
 * [Crystal for Rubyists](http://www.crystalforrubyists.com/) - Free book to bootstrap your Crystal journey
 * [crystal-lang.org](https://crystal-lang.org) - Official language site
@@ -671,8 +671,8 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 # Services and Apps
 
-* [Invidious](https://github.com/iv-org/invidious) ⭐ 26,172 | 🐛 478 | 🌐 Crystal | 📅 2026-11-27 - Invidious is an alternative front-end to YouTube
-* [icr](https://github.com/crystal-community/icr) ⭐ 507 | 🐛 14 | 🌐 Crystal | 📅 2021-09-26 - Interactive console for Crystal (like IRB for Ruby)
+* [Invidious](https://github.com/iv-org/invidious) ⭐ 26,169 | 🐛 481 | 🌐 Crystal | 📅 2026-11-27 - Invidious is an alternative front-end to YouTube
+* [icr](https://github.com/crystal-community/icr) ⭐ 508 | 🐛 14 | 🌐 Crystal | 📅 2021-09-26 - Interactive console for Crystal (like IRB for Ruby)
 * [Crank](https://github.com/arktisklada/crank) ⭐ 53 | 🐛 1 | 🌐 Crystal | 📅 2020-07-06 - A Procfile-based application manager (like Foreman)
 * [shards.info](http://shards.info/) - Web service that lists all repositories on GitHub that have Crystal code in them. The sources are available on [GitHub](https://github.com/mamantoha/shards-info) ⭐ 46 | 🐛 3 | 🌐 Crystal | 📅 2026-11-27
 * [DeBot](https://github.com/jhass/DeBot) ⭐ 36 | 🐛 1 | 🌐 Crystal | 📅 2021-05-23 - IRC bot written in Crystal
@@ -693,7 +693,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 ## DevOps
 
 * [DPPM](https://github.com/DFabric/dppm) ⭐ 119 | 🐛 0 | 🌐 Crystal | 📅 2020-07-09 - An easy, universal way to install and manage applications as packages (mostly Linux)
-* [krikri](https://github.com/weirdbricks/krikri) ⭐ 12 | 🐛 35 | 🌐 Crystal | 📅 2026-11-27 - Fast Ansible-compatible automation engine
+* [krikri](https://github.com/weirdbricks/krikri) ⭐ 12 | 🐛 8 | 🌐 Crystal | 📅 2026-11-28 - Fast Ansible-compatible automation engine
 * [ansible-crystal](https://github.com/CorbanR/ansible-crystal) ⭐ 9 | 🐛 0 | 🌐 Nix | 📅 2024-05-20 - Ansible playbook for installing crystal
 
 ## Editor Plugins
@@ -736,4 +736,4 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
